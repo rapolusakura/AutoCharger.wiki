@@ -18,7 +18,7 @@ A user opens the app and they are directed to a tab where they can select the re
 - receipient: User
 
 ### Charge struct 
-​- message: String
+- message: String
 - amount: Double
 - date: Date() 
 - sender: User
